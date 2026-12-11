@@ -14,13 +14,13 @@
 
 </div>
 
-<img src="./rain/rain-1.svg" width="100%" alt=""/>
+<br/>
 
 ## 🙋‍♀️ 내가 누구냐고?
 
 나도 지금 내가 누군지 모르겠다
 
-<img src="./rain/rain-2.svg" width="100%" alt=""/>
+<br/>
 
 ## 🛠 Tech Stack
 
@@ -41,7 +41,7 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 </p>
 
-<img src="./rain/rain-3.svg" width="100%" alt=""/>
+<br/>
 
 ## 📂 Projects
 
@@ -52,7 +52,7 @@
 | ⏰ [**MyStyle-Clock**](https://github.com/parksunsu0113/MyStyle-Clock) | 5분마다 예약 현황을 확인하는 자동화 | - |
 | 💻 [**CodingTest**](https://github.com/parksunsu0113/CodingTest) | 풀고, 시간이 지나 다시 복습하는 코딩테스트 기록 | Java |
 
-<img src="./rain/rain-4.svg" width="100%" alt=""/>
+<br/>
 
 ## 📊 GitHub Stats
 
@@ -79,7 +79,7 @@
 
 </div>
 
-<img src="./rain/rain-5.svg" width="100%" alt=""/>
+<br/>
 
 ## 🏆 Achievements
 
@@ -88,7 +88,7 @@
   <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="70" alt="YOLO"/>
 </p>
 
-<img src="./rain/rain-6.svg" width="100%" alt=""/>
+<br/>
 
 <!-- 하단 배너 -->
 <img src="./footer.svg" width="100%" alt="thanks for visiting"/>
