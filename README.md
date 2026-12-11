@@ -64,11 +64,6 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./grass/grass-dark.svg"/>
-  <img src="./grass/grass-light.svg" alt="ASCII contribution grass" width="100%"/>
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg"/>
   <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile Details" width="100%"/>
 </picture>
