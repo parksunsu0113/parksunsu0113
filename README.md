@@ -5,12 +5,12 @@
 
 <!-- 타이핑 애니메이션 -->
 <a href="https://github.com/parksunsu0113">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6FA8FF&center=true&vCenter=true&width=480&lines=Hello+World!+%F0%9F%91%8B;I'm+a+developer+%F0%9F%8C%B1;Learning+every+day+with+code+%E2%9C%A8" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EA043&center=true&vCenter=true&width=480&lines=Hello+World!+%F0%9F%91%8B;I'm+a+developer+%F0%9F%8C%B1;Learning+every+day+with+code+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=parksunsu0113&label=Profile%20views&color=6FA8FF&style=flat" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=parksunsu0113&label=Profile%20views&color=2EA043&style=flat" alt="profile views" />
 
 </div>
 
@@ -58,12 +58,12 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=parksunsu0113&theme=default&hide_border=true&ring=6FA8FF&fire=6FA8FF&currStreakLabel=6FA8FF" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=parksunsu0113&theme=default&hide_border=true&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" alt="GitHub Streak" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=parksunsu0113&show_icons=true&hide_border=true&icon_color=6FA8FF&title_color=6FA8FF" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parksunsu0113&layout=compact&hide_border=true&title_color=6FA8FF" height="165" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=parksunsu0113&show_icons=true&hide_border=true&icon_color=2EA043&title_color=2EA043" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parksunsu0113&layout=compact&hide_border=true&title_color=2EA043" height="165" alt="Top Languages" />
 
 </div>
 
