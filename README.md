@@ -1,5 +1,5 @@
 <!-- 상단 배너 -->
-<img src="./header.svg?v=1797003427" width="100%" alt="parksunsu0113"/>
+<img src="./header.svg?v=1797003633" width="100%" alt="parksunsu0113"/>
 
 <div align="center">
 
@@ -91,4 +91,4 @@
 <br/>
 
 <!-- 하단 배너 -->
-<img src="./footer.svg?v=1797003427" width="100%" alt="thanks for visiting"/>
+<img src="./footer.svg?v=1797003633" width="100%" alt="thanks for visiting"/>
