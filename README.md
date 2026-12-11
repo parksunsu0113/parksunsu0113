@@ -58,12 +58,24 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=parksunsu0113&theme=default&hide_border=true&ring=2EA043&fire=2EA043&currStreakLabel=2EA043" alt="GitHub Streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=parksunsu0113&hide_border=true&background=00000000&ring=2EA043&fire=2EA043&currStreakLabel=2EA043&theme=dark"/>
+  <img src="https://streak-stats.demolab.com?user=parksunsu0113&hide_border=true&background=00000000&ring=2EA043&fire=2EA043&currStreakLabel=2EA043&theme=default" alt="GitHub Streak"/>
+</picture>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg"/>
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" alt="Profile Details" width="100%"/>
+</picture>
 
-<img src="https://github-readme-stats.vercel.app/api?username=parksunsu0113&show_icons=true&hide_border=true&icon_color=2EA043&title_color=2EA043" height="165" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parksunsu0113&layout=compact&hide_border=true&title_color=2EA043" height="165" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg"/>
+  <img src="./profile-summary-card-output/github/3-stats.svg" alt="GitHub Stats" width="49%"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" alt="Repos per Language" width="49%"/>
+</picture>
 
 </div>
 
